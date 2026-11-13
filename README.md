@@ -14,7 +14,7 @@
 ### About
 
 - Product designer at Phoenix Code
-- ~3 years across product design, UX research, branding, and design systems
+- 3+ years across product design, UX research, branding, and design systems
 - Design language rooted in Indian maximalism
 - Also curious about psychology, neuroscience, and how music affects cognition and emotion
 
