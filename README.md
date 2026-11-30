@@ -21,8 +21,6 @@
 ### Side projects
 
 - **[krisby.in](https://krisby.in)** — personal portfolio, built in Framer around a Walkman/cassette metaphor with a custom animated component
-- **StealStickers.com** — sticker sheet builder with a public "steal" mechanic, built with Next.js, Supabase, Razorpay, Vercel
-- **Bombay Roses.in** — analogue-photo-filter concept, ranked top of seven directions for viral potential
 - **Daachis.in / daachis.co.in** — matchbox brand celebrating Indian maximalism
 
 ### Find me
