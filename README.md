@@ -21,7 +21,7 @@
 ### Side projects
 
 - **[krisby.in](https://krisby.in)** — personal portfolio, built in Framer around a Walkman/cassette metaphor with a custom animated component
-- **Daachis.in / daachis.co.in** — matchbox brand celebrating Indian maximalism
+- **Daachis.com** — matchbox brand celebrating Indian maximalism
 
 ### Find me
 
